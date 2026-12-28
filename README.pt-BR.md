@@ -1,6 +1,6 @@
-<img src="assets/banner-pt.svg" width="100%" alt="Marcus Ferreira. Crio software com IA e meço se ele funciona de verdade. Abaixo, um gráfico com 300 reamostragens de um experimento real: poucos pontos em piorou, alguns em igual, a maioria em melhorou.">
+<img src="assets/banner-pt.svg" width="100%" alt="Marcus Ferreira. Crio software com IA e meço se ele funciona de verdade. Desenho de uma trena.">
 
-Crio agentes e ferramentas de IA e faço experimentos para descobrir onde eles falham. Os pontos acima vêm de um desses experimentos.
+Crio agentes e ferramentas de IA e faço experimentos para descobrir onde eles falham.
 
 **[Veja os resultados no ar](https://zeroum2345.github.io/mcp-tester/)**, [LinkedIn](https://www.linkedin.com/in/marcus-mpsf), [email](mailto:marcuspsferreira@gmail.com), [English](README.md)
 

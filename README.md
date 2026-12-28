@@ -1,6 +1,6 @@
-<img src="assets/banner-en.svg" width="100%" alt="Marcus Ferreira. I build software with AI, and I measure whether it really works. Below, a dot plot of 300 resamples from a real experiment: a few dots on worse, some on no change, most on better.">
+<img src="assets/banner-en.svg" width="100%" alt="Marcus Ferreira. I build software with AI, and I measure whether it really works. Drawn as a tape measure.">
 
-I build AI agents and tools, then run experiments to find out where they fail. The dots above come from one of those experiments.
+I build AI agents and tools, then run experiments to find out where they fail.
 
 **[See the live results](https://zeroum2345.github.io/mcp-tester/)**, [LinkedIn](https://www.linkedin.com/in/marcus-mpsf), [email](mailto:marcuspsferreira@gmail.com), [Português](README.pt-BR.md)
 
