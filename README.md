@@ -1,49 +1,29 @@
 <img src="assets/banner-en.svg" width="100%" alt="Marcus Ferreira. I build software with AI, and I measure whether it really works. Below, a dot plot of 300 resamples from a real experiment: a few dots on worse, some on no change, most on better.">
 
-[Português](README.pt-BR.md)
+I build AI agents and tools, then run experiments to find out where they fail. The dots above come from one of those experiments.
 
-I'm a software engineer and AI researcher from Brazil. I work on AI agents that use tools (MCP), on evaluating language models, and on the web and mobile apps around them.
+**[See the live results](https://zeroum2345.github.io/mcp-tester/)**, [LinkedIn](https://www.linkedin.com/in/marcus-mpsf), [email](mailto:marcuspsferreira@gmail.com), [Português](README.pt-BR.md)
 
-<sub>The dots are real data from toolverdict, my first project below. Most fall on "better", but too many don't, so the verdict was "inconclusive".</sub>
+## Do better tool descriptions help AI models?
 
-## Projects
+<a href="https://zeroum2345.github.io/mcp-tester/"><img src="https://raw.githubusercontent.com/Zeroum2345/mcp-tester/main/docs/images/before-after.png" width="100%" alt="toolverdict's result: inconclusive. The new descriptions used 54% more tokens, and the margin of error includes zero."></a>
 
-### [toolverdict](https://github.com/Zeroum2345/mcp-tester)
+**[toolverdict](https://github.com/Zeroum2345/mcp-tester)** gives the same tasks to the same model with the old and the new descriptions, and says whether the change really made a difference. I tested an official rewrite with 960 answers from two small local models: about 53% more tokens, and no proof that it helped.
 
-Tells you whether new tool descriptions really help an AI model, or only cost more. It runs a controlled A/B experiment and answers "improved", "got worse" or "inconclusive".
+Python, MCP, SQLite, React, TypeScript. [Live results](https://zeroum2345.github.io/mcp-tester/), [code](https://github.com/Zeroum2345/mcp-tester)
 
-In the first study, 960 answers from two local models, an official rewrite used about 53% more tokens and the test could not show that it helped.
+## Can you trust an AI that reads invoices?
 
-Python, MCP SDK, SQLite, React, TypeScript. **[See the results](https://zeroum2345.github.io/mcp-tester/)**
+<a href="https://github.com/Zeroum2345/invoicegate"><img src="assets/invoicegate-en.png" width="100%" alt="invoicegate: the model gave the buyer's tax number as the seller's in 3 of 10 test invoices. The access key contains the seller's number, so comparing the two would catch all three."></a>
 
-### [invoicegate](https://github.com/Zeroum2345/invoicegate) (in development)
+**[invoicegate](https://github.com/Zeroum2345/invoicegate)** is what I'm building now. It will read Brazilian invoices with a model that runs on your own computer, check every field it can in code, and send only the doubtful ones to a person.
 
-It will read Brazilian invoices from a PDF or a photo with a local vision model, check the fields in code and send only the doubtful ones to a person. It will also measure how many errors get past the checks.
+Python, Ollama, Qwen3-VL. [Code](https://github.com/Zeroum2345/invoicegate), [first test](https://github.com/Zeroum2345/invoicegate/blob/main/docs/decisions.md#stage-0-short-test-result-2026-12-27)
 
-Python, Ollama, Qwen3-VL.
+## How I build with AI
 
-## How I work with AI
+I set the question and the rules, and Claude Code writes most of the code. Each project has a public log of who decided what and where the AI got it wrong: [toolverdict](https://github.com/Zeroum2345/mcp-tester/blob/main/docs/decisions.md), [invoicegate](https://github.com/Zeroum2345/invoicegate/blob/main/docs/decisions.md).
 
-I set the question, the rules and the limits, and I approve what matters. Claude Code researches, writes code and tests, and proposes options. Both projects publish a decision log with the alternatives and who decided what: [toolverdict](https://github.com/Zeroum2345/mcp-tester/blob/main/docs/decisions.md), [invoicegate](https://github.com/Zeroum2345/invoicegate/blob/main/docs/decisions.md).
+## Beyond these projects
 
-## Experience
-
-- **AI and 5G research, SPLab x IBM** (since 2025). I work on an MCP-based system in which AI agents manage 5G networks. I compared combinations of models and prompts: the best reached 98% accuracy, the weakest 78%. Co-author of *An MCP-based Solution for Managing Slices in Private 5G Networks* (WGRS 2026).
-- **AI quality analyst, Outlier** (since 2026). I evaluate code written by AI models and explain where the reasoning fails.
-- **Freelance full-stack developer** (2023 to 2025). Web and mobile apps for clients in several industries.
-- **Co-founder and tech lead, Pirraio Tech** (2021 to 2023). I led a team of three and delivered production software for three clients.
-
-**Education:** Computer Science, Federal University of Campina Grande (UFCG), 2023 to 2026.
-
-**Award:** in 2021 I won the Brazilian Technology Olympiad (OBT) with an app for sustainable technology, and the prize included a visit to the MIT campus.
-
-## Tools I use
-
-- **AI:** MCP, LLM evaluation, RAG, fine-tuning, PyTorch, scikit-learn, LangChain
-- **Backend:** Python, FastAPI, Java, Spring Boot, Node.js, NestJS
-- **Frontend and mobile:** TypeScript, React, Next.js, React Native
-- **Data and infrastructure:** PostgreSQL, MySQL, Firebase, AWS, Docker
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/marcus-mpsf) or [marcuspsferreira@gmail.com](mailto:marcuspsferreira@gmail.com)
+I research AI agents that manage 5G networks, at SPLab with IBM, and co-authored *An MCP-based Solution for Managing Slices in Private 5G Networks* (WGRS 2026). Before that I co-founded a startup and built web and mobile apps with TypeScript, React, Next.js, Java and Spring Boot.
