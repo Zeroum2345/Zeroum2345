@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.svg">
-  <img src="assets/banner-en-light.svg" width="100%" alt="Marcus Ferreira. I build software with AI, and I measure whether it really works. Bar chart of a real experiment: a few results are worse, some are the same and most are better.">
+  <img src="assets/banner-en-light.svg" width="100%" alt="Marcus Ferreira. I build software with AI, and I measure whether it really works.">
 </picture>
 
-I build AI agents and tools, then run experiments to find out where they fail. The chart above comes from one of those experiments.
+I build AI agents and tools, then run experiments to find out where they fail.
 
 **[See the live results](https://zeroum2345.github.io/mcp-tester/)**, [LinkedIn](https://www.linkedin.com/in/marcus-mpsf), [email](mailto:marcuspsferreira@gmail.com), [Português](README.pt-BR.md)
 

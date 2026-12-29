@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.svg">
-  <img src="assets/banner-pt-light.svg" width="100%" alt="Marcus Ferreira. Crio software com IA e meço se ele funciona de verdade. Gráfico de barras de um experimento real: poucos resultados pioraram, alguns ficaram iguais e a maioria melhorou.">
+  <img src="assets/banner-pt-light.svg" width="100%" alt="Marcus Ferreira. Crio software com IA e meço se ele funciona de verdade.">
 </picture>
 
-Crio agentes e ferramentas de IA e faço experimentos para descobrir onde eles falham. O gráfico acima vem de um desses experimentos.
+Crio agentes e ferramentas de IA e faço experimentos para descobrir onde eles falham.
 
 **[Veja os resultados no ar](https://zeroum2345.github.io/mcp-tester/)**, [LinkedIn](https://www.linkedin.com/in/marcus-mpsf), [email](mailto:marcuspsferreira@gmail.com), [English](README.md)
 
